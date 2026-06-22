@@ -11,7 +11,7 @@
 
 ## 📥 Download Resume
 
-👉 [Download Latest Resume](./Sanket_Baviskar_WordPress_Developer_Resume.pdf)
+👉 [Download Latest Resume](./Sanket_Baviskar_WordPress_Web_Developer_CV.pdf)
 
 ---
 
@@ -23,6 +23,6 @@
 
 ---
 
-### 🎯 Core Skills
+## 🎯 Core Skills
 
 WordPress • WooCommerce • PHP • Elementor • ACF • REST API • MySQL • JavaScript • HTML5 • CSS3 • Performance Optimization • Website Security
